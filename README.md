@@ -28,6 +28,16 @@ The program checks:
 - Numbers
 - Special characters
 
+## Security Criteria
+
+The password is evaluated based on:
+
+- Minimum length of 8 characters
+- Presence of uppercase letters
+- Presence of lowercase letters
+- Presence of numbers
+- Presence of special characters
+
 ## Example
 
 Input:
